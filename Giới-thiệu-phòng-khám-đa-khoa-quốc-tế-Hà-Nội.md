@@ -35,6 +35,7 @@ Có bệnh nhưng không có thời gian thăm khám là tình trạng chung c�
  ### Liên hệ với Phòng khám Đa khoa Quốc tế Hà Nội
 
 Với mong muốn mang lại các dịch vụ y tế chất lượng cao, an toàn và hiệu quả, Phòng khám Đa khoa Quốc tế Hà Nội luôn sẵn sàng lắng nghe và đáp ứng những nhu cầu thiết yếu của người bệnh. Do đó, luôn có nhiều hơn một cách để bệnh nhân có thể liên hệ để nhận được sự hỗ trợ từ Phòng khám. Người bệnh có thể liên hệ tới Phòng khám theo 3 cách sau:
+
 Cách 1: Trực tiếp tới Phòng khám tại địa chỉ 152 Xã Đàn, Đống Đa, Hà Nội.
 
 Cách 2: Gọi điện thoại tới số **0969 668 152** để được các chuyên gia tư vấn hỗ trợ và giúp đặt lịch trực tuyến.
